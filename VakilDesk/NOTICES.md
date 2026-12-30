@@ -6,8 +6,7 @@ It preserves the earlier notice's information and adds no licence grant.
 - No dependency source trees, prebuilt dependencies or native binaries are included
   in this candidate. Retain upstream notices and verify licence terms before
   distribution.
-- The application declares `publish_to: 'none'` and includes no `LICENSE` file. No
-  authority to redistribute the app is assumed; confirm authorship and rights first.
+- The application sets `publish_to: 'none'`. See [portfolio rights](../RIGHTS.md).
 - Flutter and the Dart SDK, Material UI and icons, Cupertino icons, sqflite/SQLite,
   Google ML Kit, notification, PDF, image, file-picking, sharing and other
   dependencies retain their own terms. See `pubspec.lock` for full identities and

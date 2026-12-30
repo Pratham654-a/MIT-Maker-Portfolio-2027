@@ -1,8 +1,6 @@
-# TokenFlux — source candidate
+# TokenFlux
 
-> **Status: source candidate prepared 30 December 2026. Not published.**
-> Distribution, visibility and licence clearance require the author's confirmation.
-> This candidate carries the source, engine and evidence unchanged from the snapshot.
+Portfolio snapshot • 30 December 2026
 
 TokenFlux is a browser-only React and TypeScript prototype for exploring how
 scheduling policies affect deadline misses and simulated token costs under synthetic
@@ -123,12 +121,8 @@ caching, batch discount, real savings or benchmarking claim is established.
 - OpenCode assisted development across the portfolio.
 - FCFS (first come, first served) and EDF (earliest deadline first) are established
   methods; do not attribute them as original inventions.
-- Tool or commit names do not establish manual authorship of any individual line;
-  the applicant must confirm the personal-decision wording used in any application.
+- Tool and commit credits describe assistance and do not identify who typed each line.
 
-## Licence and notices
+## Rights and third-party notices
 
-`package.json` declares MIT for the project, but the snapshot contains no `LICENSE`
-file; confirm authority and add an appropriate licence text before publication.
-Third-party dependencies remain under their own licences — see [NOTICES.md](NOTICES.md).
-No dependency source trees or `node_modules` are bundled.
+© 2026 Pratham Patil. All rights reserved for original work. See [portfolio rights](../RIGHTS.md), [third-party notices](NOTICES.md) and [provenance](PROVENANCE.md).

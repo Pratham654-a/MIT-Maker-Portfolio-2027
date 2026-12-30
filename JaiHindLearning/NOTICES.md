@@ -2,7 +2,7 @@
 
 ## Project licence
 
-The applicant confirms permission to share the source. This snapshot does not grant a general reuse licence.
+Original work is shared for evaluation. See [portfolio rights](../RIGHTS.md).
 
 ## Authorship and AI assistance
 

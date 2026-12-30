@@ -20,7 +20,8 @@ Only documentation and packaging metadata changed for the candidate:
    this `PROVENANCE.md`, preserving dependency identities, declared licences and
    credits.
 3. Removed internal working notes that are not part of the source.
-4. Regenerated `CONTENTS.sha256` for the candidate file set.
+4. Changed the root package licence field from MIT to UNLICENSED in the portfolio package and lockfile. Dependency licences are unchanged.
+5. Regenerated `CONTENTS.sha256` for the candidate file set.
 
 No application source, scheduler code, tests, experiment design, evidence CSV or
 benchmark file was modified. `AUTHOR_URL` was already empty in the selected snapshot
@@ -39,6 +40,6 @@ benchmark file was modified. `AUTHOR_URL` was already empty in the selected snap
 
 ## Boundaries
 
-- Not published, deployed or submitted. No Git remote or visibility was changed.
+- The original offline checks did not deploy the app or change repository visibility.
 - The original `Source` folder and original working notes remain untouched and private.
 - Synthetic simulation outputs only; no real savings, billing, user or production data.

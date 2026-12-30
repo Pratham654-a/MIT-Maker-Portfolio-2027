@@ -59,6 +59,6 @@ No Dart/Flutter source, SQLite schema/migration, test or probe logic was modifie
 
 ## Boundaries
 
-- Not published, pushed or submitted; no database or real court data was accessed.
+- The original offline checks used no real court data or production database.
 - Synthetic evaluation fixtures only. No general privacy, OCR accuracy or live
   judicial-service claim is made.

@@ -41,6 +41,8 @@
 
 4. **Portfolio artwork** — The AI-assisted packaging step omitted two WebP illustrations and two screenshots and their documentation links and substituted the existing app icon in the landing and dashboard components. Earlier build results predate this cosmetic change.
 
+5. **Package metadata** — The root npm package and lockfile mark this portfolio copy as `UNLICENSED`. Third-party terms are unchanged.
+
 Everything else is the tracked source at `978ac2d` unchanged.
 
 ## Original work vs portfolio-preparation additions

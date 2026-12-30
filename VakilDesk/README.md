@@ -1,8 +1,6 @@
-# VakilDesk — source candidate
+# VakilDesk
 
-> **Status: source candidate prepared 30 December 2026. Not published or released.**
-> No redistribution licence is established; confirm authorship, dependency terms and
-> distribution rights before sharing. Use only the synthetic evaluation flavour.
+Portfolio snapshot • 30 December 2026. Use the synthetic evaluation flavour only.
 
 VakilDesk is a Flutter/Dart legal-practice workspace prototype. This candidate is
 the corrected evaluation source snapshot (the "D1" snapshot) and contains the
@@ -115,8 +113,6 @@ of Flutter in this review.
   OCR accuracy, court-data accuracy, notification delivery or real-judicial-service
   claim is made. OCR/ML Kit, SQLite and Android runtime behaviour are unverified here.
 
-## Licence and notices
+## Rights and third-party notices
 
-`pubspec.yaml` sets `publish_to: 'none'`; no licence file is present and no right to
-redistribute the app or its third-party dependencies is assumed. See
-[NOTICES.md](NOTICES.md) and [PROVENANCE.md](PROVENANCE.md).
+© 2026 Pratham Patil. All rights reserved for original work. See [portfolio rights](../RIGHTS.md), [third-party notices](NOTICES.md) and [provenance](PROVENANCE.md).

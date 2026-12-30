@@ -1,6 +1,6 @@
 # Jai Hind Learning
 
-Portfolio snapshot based on 978ac2d. The applicant confirms permission to share the source. The review copy uses the existing app icon in place of decorative artwork. The recorded test exercises the database independently of the production UI.
+Portfolio snapshot based on 978ac2d. The review copy uses the existing app icon in place of decorative artwork. The recorded test exercises the database independently of the production UI.
 
 Jai Hind Learning is a Next.js and TypeScript school learning workspace with a
 fictional browser demo (`/demo`) and a separate authenticated school workspace
@@ -98,6 +98,6 @@ README, notices and provenance notes were prepared during portfolio preparation
 with AI assistance; `verification/privacy-check.ts` was written then. Those
 additions are distinct from the project's earlier work.
 
-## Licence and permissions
+## Rights and third-party notices
 
-The applicant confirms permission to share this source. No general reuse licence is included. Dependency licences are listed in [NOTICES.md](NOTICES.md).
+© 2026 Pratham Patil. All rights reserved for original work. See [portfolio rights](../RIGHTS.md), [third-party notices](NOTICES.md) and [provenance](PROVENANCE.md).

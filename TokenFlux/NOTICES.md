@@ -3,9 +3,7 @@
 This file records the third-party credit and licence information for this candidate.
 It preserves the earlier notice's information and does not add or change any licence.
 
-- The project declares **MIT** in `package.json` and marks the package private. There
-  is no `LICENSE` file in the snapshot; confirm authorship/authority and include a
-  licence text before distributing.
+- This snapshot uses `UNLICENSED` for the root npm package. See [portfolio rights](../RIGHTS.md).
 - No dependency source trees or prebuilt dependencies are included in this candidate.
   Retain upstream notices and verify licence terms before distribution.
 - Dependency versions and declared licences below come from the locked manifest and

@@ -23,3 +23,7 @@ Compare the data array to [holdout.csv](TokenFlux/evidence/holdout.csv). The tra
 ## Credits
 
 I initiated the projects, made code edits, occasionally used GitHub Copilot, chose the problems and features, reviewed AI-assisted work and requested changes. Codex generated substantial implementation and tests, including the PCADS logic and VakilDesk duplicate check. ChatGPT helped with planning and documentation. DeepSeek through OpenCode assisted the portfolio review. See each project's PROVENANCE.md and NOTICES.md for further attribution and limits.
+
+## Rights
+
+© 2026 Pratham Patil. All rights reserved for original work. See [portfolio rights](RIGHTS.md) and each project’s NOTICES.md for third-party terms.
