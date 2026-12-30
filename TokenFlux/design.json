@@ -1,0 +1,86 @@
+{
+  "created": "2026-12-27T02:23:47.315930+05:30",
+  "title": "D1 synthetic paired design",
+  "exploratorySeeds": [
+    20260417,
+    20260418,
+    20260419,
+    20260420,
+    20260421
+  ],
+  "groups": {
+    "standard": {},
+    "low": {
+      "taskCount": 500
+    },
+    "high": {
+      "taskCount": 2000
+    },
+    "burst": {
+      "arrivalProfile": "front-loaded",
+      "taskCount": 1500
+    },
+    "limited": {
+      "totalCapacity": 800000
+    },
+    "excess": {
+      "totalCapacity": 3200000
+    },
+    "tight": {
+      "minDeadlineBuckets": 1,
+      "maxDeadlineBuckets": 1
+    },
+    "flexible": {
+      "minDeadlineBuckets": 5,
+      "maxDeadlineBuckets": 9,
+      "flexRatio": 0.9
+    },
+    "mixed": {
+      "urgentRatio": 0.4,
+      "flexRatio": 0.45
+    },
+    "cheap": {
+      "overflowPricePerMillion": 3
+    },
+    "dear": {
+      "overflowPricePerMillion": 27
+    },
+    "reject": {
+      "validationFailureRate": 0.15,
+      "validationRetryLimit": 1
+    }
+  },
+  "holdoutSeeds": [
+    71342101,
+    71342102,
+    71342103,
+    71342104,
+    71342105,
+    71342106,
+    71342107,
+    71342108,
+    71342109,
+    71342110,
+    71342111,
+    71342112,
+    71342113,
+    71342114,
+    71342115,
+    71342116,
+    71342117,
+    71342118,
+    71342119,
+    71342120
+  ],
+  "holdout": {
+    "taskCount": 1250,
+    "totalCapacity": 1750000,
+    "minDeadlineBuckets": 1,
+    "maxDeadlineBuckets": 4,
+    "arrivalProfile": "back-loaded",
+    "urgentRatio": 0.25,
+    "overflowPricePerMillion": 13,
+    "validationFailureRate": 0.08
+  },
+  "decision": "Freeze standard-enterprise engine and objective weights. Report all FCFS, EDF, PCADS paired means, strict matches and PCADS minus EDF sign counts. Primary metric lower objective. Secondary metrics bill, service, utilization and violations. No tuning, no exclusion."
+}
