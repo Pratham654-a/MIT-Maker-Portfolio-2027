@@ -34,9 +34,19 @@ python -B TokenFlux/verify.py
 
 The [verifier](TokenFlux/verify.py) runs the engine and compares every field against 108 replay, 180 exploratory and 60 [holdout rows](TokenFlux/evidence/holdout.csv). It checks that the three policies share the same workload hash per group and seed. This tests reproducibility. It does not independently validate the engine’s assumptions.
 
-## Credits
+## Personal Contributions and Development Tools
 
-I initiated the projects, made code edits, occasionally used GitHub Copilot, chose the problems and features, reviewed AI-assisted work and requested changes. Codex generated substantial implementation and tests, including the PCADS logic and VakilDesk duplicate check. ChatGPT helped with planning and documentation. DeepSeek through OpenCode assisted the portfolio review. OpenAI Codex also drafted the replay verifier, its tests, the reciprocal family check and this review guide during portfolio preparation. See each project's PROVENANCE.md and NOTICES.md for further attribution and limits.
+I initiated all three projects, identified the problems they address, designed their workflows and defined their features. I personally wrote and modified source code, reviewed implementations and tested their behaviour.
+
+- **VakilDesk** — I designed the hearing-date review workflow around practical problems faced by advocates.
+- **Jai Hind Learning** — I worked on school communication, attendance management and parent access requirements.
+- **TokenFlux** — I explored scheduling strategies and compared their performance using simulated workloads.
+
+I used ChatGPT for technical discussions, planning and documentation, and occasionally used GitHub Copilot. OpenAI Codex contributed implementation and tests, including PCADS logic, VakilDesk duplicate checks, verification scripts and regression tests.
+
+DeepSeek through OpenCode assisted with verification, documentation and demonstration preparation.
+
+Each project's PROVENANCE.md and NOTICES.md provide additional attribution and technical details.
 
 ## Rights
 
