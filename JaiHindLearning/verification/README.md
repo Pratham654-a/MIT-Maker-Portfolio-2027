@@ -36,3 +36,11 @@ rendered process PDF and the recording itself are kept outside this candidate.
 The harness is not the hosted school portal and is not part of the application.
 The opt-in Playwright suite in `tests/` requires installed browsers and is
 separate from this check.
+
+## Follow-up check
+
+The earlier 15-check result predates the reciprocal family check. The expanded
+suite passed 16/16 in an offline run with Node 24.24.0 and PGlite 0.6.3.
+Both parents queried the full attendance list. Each saw only the record for
+their own child. This run exercised the database rules with invented records.
+It did not rebuild the web application or test a deployed school system.

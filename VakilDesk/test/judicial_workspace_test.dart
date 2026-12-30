@@ -167,6 +167,23 @@ void main() {
     await db.update('cases', {'courtName': 'Other'}, where: 'id=1');
     await expectLater(workspace.refresh(1), throwsStateError);
   });
+  test('A second open review cannot undo an approved date', () async {
+    final first = await ready();
+    final second = await workspace.load(1);
+    expect(second.block, isNull);
+    await workspace.decide(first, ReviewAction.approve, 'Compared both dates');
+
+    await expectLater(
+      workspace.decide(second, ReviewAction.reject, 'Keep original date'),
+      throwsStateError,
+    );
+
+    final saved = await workspace.load(1);
+    expect(saved.state.local['hearingDate'], '30/12/2026');
+    expect(saved.history.map((row) => row['decisionStatus']), ['Approved']);
+    expect(saved.history.single['previousValue'], '28/12/2026');
+  });
+
   test(
     'V14 review, clash, defer, approve, reopen and inspect history',
     () async {

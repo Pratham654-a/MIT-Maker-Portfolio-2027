@@ -280,6 +280,23 @@ async function main() {
     ],
   });
 
+  // Check both directions without a child filter, just as a family dashboard would.
+  const familyA = await as(ids.parentA, tx =>
+    tx.query<{ id: string; student_id: string }>("select id, student_id from public.attendance_records")
+  );
+  record({
+    id: "reciprocal-family-isolation",
+    description: "Each family lists attendance for the same class without filtering by student.",
+    actor: "Both parents",
+    expected: "One distinct record per family, each for its own child",
+    actual: `Family A rows=${familyA.rows.length}, Family B rows=${unrelatedParentAll.rows.length}`,
+    status: familyA.rows.length === 1 && familyA.rows[0].id === target.id &&
+      familyA.rows[0].student_id === ids.studentA && unrelatedParentAll.rows.length === 1 &&
+      unrelatedParentAll.rows[0].student_id === ids.studentB &&
+      unrelatedParentAll.rows[0].id !== target.id ? "pass" : "fail",
+    sourceRefs: ["supabase/migrations/202612100005_batch7_attendance_admin.sql:873-879"],
+  });
+
   const unrelatedNotificationRead = await as(ids.parentB, tx =>
     tx.query("select * from public.attendance_notifications where student_id=$1", [ids.studentA])
   );
